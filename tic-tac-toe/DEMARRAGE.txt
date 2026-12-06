@@ -11,4 +11,8 @@ Arrete les autres labs s'ils utilisent deja le port 5173.
 Si PowerShell bloque npm, utilise npm.cmd.
 
 Deux joueurs jouent en cliquant sur les cases, a tour de role.
-Dans la version finale, les boutons de l'historique permettent de revoir les coups.
+Les boutons de l'historique permettent de revoir les coups.
+"Go to game start" revient au plateau vide pour recommencer.
+
+Etape a faire dans ton navigateur : installer React Developer Tools,
+puis ouvrir l'onglet Components. Les etapes sont dans README.md.
