@@ -1,0 +1,21 @@
+{
+  "name": "campus-events-database-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "drizzle-orm": "0.45.0",
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.0"
+  }
+}
