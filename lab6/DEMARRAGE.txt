@@ -1,0 +1,29 @@
+LAB 6 - COMPTES ET SESSIONS
+
+Ouvre le dossier lab6 dans Visual Studio Code.
+
+Terminal 1 :
+  cd server
+  npm install
+  npm run setup
+  npm run dev
+
+Terminal 2, ouvert depuis lab6 :
+  cd client
+  npm install
+  npm run dev
+
+Ouvre http://localhost:5173 et garde les deux terminaux ouverts.
+Node.js 22.12 ou plus recent est necessaire.
+Si PowerShell bloque npm, utilise npm.cmd.
+
+Compte administrateur de demonstration demande par le lab :
+  Email : admin@events.dev
+  Mot de passe : admin-pass-123
+
+Tu peux aussi creer un compte etudiant avec Register.
+Les donnees repartent de zero quand Express redemarre : c'est normal pour ce lab.
+Les reponses aux 11 questions sont dans ANSWERS.md.
+La version JWT se trouve dans le dossier separe lab6-challenge.
+Arrete les deux serveurs du Lab 5 ou du Lab 6 avant de lancer une autre version.
+Ne depose jamais .env, node_modules, jar ou admin sur GitHub.
