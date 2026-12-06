@@ -1,0 +1,27 @@
+1. Ouvre le dossier lab5 dans Visual Studio Code.
+2. Ouvre un terminal et execute :
+
+   cd server
+   npm install
+   npm run dev
+
+3. Ouvre un DEUXIEME terminal dans lab5 et execute :
+
+   cd client
+   npm install
+   npm run dev
+
+4. Garde les deux terminaux ouverts.
+5. Ouvre http://localhost:5173 dans ton navigateur.
+
+Il faut Node.js 22.12 ou une version plus recente.
+Si PowerShell bloque npm, utilise npm.cmd a la place de npm.
+Les evenements sont conserves en memoire : ils reviennent a leur etat initial
+quand tu redemarres le serveur Express. C'est le fonctionnement demande dans le lab.
+
+Pour remettre le travail sur GitHub, copie lab5 dans ton depot webdev-labs.
+Depuis la racine de ce depot :
+
+   git add lab5
+   git commit -m "Complete Lab 5 Campus Events"
+   git push
