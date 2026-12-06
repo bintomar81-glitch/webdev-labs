@@ -1,0 +1,28 @@
+LAB 7 - BASE DE DONNEES SQLITE ET DRIZZLE
+
+Ouvre le dossier lab7 dans Visual Studio Code.
+Il faut Node.js 22.12 ou une version plus recente.
+Arrete les serveurs des autres labs pour liberer les ports 3000 et 5173.
+
+Premier terminal :
+  cd server
+  npm install
+  npm run db:migrate
+  npm run db:seed
+  npm run dev
+
+Deuxieme terminal, ouvert depuis lab7 :
+  cd client
+  npm install
+  npm run dev
+
+Ouvre http://localhost:5173. Garde les deux terminaux ouverts.
+Si PowerShell bloque npm, utilise npm.cmd.
+
+Ajoute un evenement, clique sur Going?, puis recharge la page.
+L'evenement et le choix Going restent enregistres, meme apres un redemarrage.
+
+Pour les demarrages suivants : npm run dev dans server et dans client.
+Ne relance pas db:seed si tu veux garder tes evenements : cette commande les remplace.
+Les migrations sont deja fournies. Ne les genere pas a nouveau pour le premier lancement.
+Ne depose jamais events.db ou node_modules sur GitHub.
