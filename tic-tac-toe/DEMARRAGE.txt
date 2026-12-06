@@ -1,0 +1,14 @@
+ASSIGNMENT 2 - TIC-TAC-TOE
+
+Il faut Node.js 22.12 ou une version plus recente.
+Ouvre ce dossier dans Visual Studio Code, puis ouvre un terminal :
+
+  npm install
+  npm run dev
+
+Ouvre http://localhost:5173.
+Arrete les autres labs s'ils utilisent deja le port 5173.
+Si PowerShell bloque npm, utilise npm.cmd.
+
+Deux joueurs jouent en cliquant sur les cases, a tour de role.
+Dans la version finale, les boutons de l'historique permettent de revoir les coups.
